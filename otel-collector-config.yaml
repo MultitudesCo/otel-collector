@@ -41,8 +41,8 @@ receivers:
 processors:
   memory_limiter:
     check_interval: 1s
-    limit_mib: 512
-    spike_limit_mib: 256
+    limit_percentage: 80
+    spike_limit_percentage: 25
 
   aggregation:
     attribute_key: "user.email"        # Group by user email
